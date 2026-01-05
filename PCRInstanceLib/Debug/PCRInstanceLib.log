@@ -1,0 +1,83 @@
+﻿生成启动时间为 2026/1/5 10:58:20。
+     1>项目“D:\PS96PCRV2.1.24 - 96孔位光扫描\PCRInstanceLib\PCRInstanceLib.vcxproj”在节点 3 上(build 个目标)。
+     1>InitializeBuildStatus:
+         正在创建“Debug\PCRInstanceLib.unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+       ClCompile:
+         E:\2010\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _WINDOWS /D _DEBUG /D _AFXEXT /D _WINDLL /D _UNICODE /D UNICODE /D _AFXDLL /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"StdAfx.h" /Fp"Debug\PCRInstanceLib.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         E:\2010\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _WINDOWS /D _DEBUG /D _AFXEXT /D _WINDLL /D _UNICODE /D UNICODE /D _AFXDLL /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt dllmain.cpp
+         dllmain.cpp
+         E:\2010\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _WINDOWS /D _DEBUG /D _AFXEXT /D _WINDLL /D _UNICODE /D UNICODE /D _AFXDLL /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\PCRInstanceLib.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt HeatMCheckParam.cpp InstanceDemo.cpp InstancePCR.cpp InstancePS384.cpp InstancePS96.cpp InstrumentPCR.cpp LogDataDB.cpp LogFile.cpp LogManager.cpp PCRInstanceLib.cpp PeltierCheckParam.cpp PublicFun.cpp SensorMCheckParam.cpp SerialPortPCR.cpp
+         SerialPortPCR.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h(658): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+         SensorMCheckParam.cpp
+         PublicFun.cpp
+         PeltierCheckParam.cpp
+         PCRInstanceLib.cpp
+         LogManager.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h(658): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+         LogFile.cpp
+         LogDataDB.cpp
+         InstrumentPCR.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h(658): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+         InstancePS96.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\instanceps96.cpp : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h(658): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\instanceps96.cpp(167): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\instanceps96.cpp(202): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\instanceps96.cpp(216): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\instanceps96.cpp(278): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+         InstancePS384.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h(658): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+         InstancePCR.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h(658): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+         InstanceDemo.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\declarespcr.h(658): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+         HeatMCheckParam.cpp
+         正在生成代码...
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\pcrinstancelib\heatmcheckparam.cpp(50): warning C4715: “CHeatMCheckParam::GetPeltierCheckParam”: 不是所有的控件路径都返回值
+       ResourceCompile:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /D _DEBUG /D _UNICODE /D UNICODE /D _AFXDLL /l"0x0409" /IDebug\ /nologo /fo"Debug\PCRInstanceLib.res" PCRInstanceLib.rc 
+       ManifestResourceCompile:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /nologo /fo"Debug\PCRInstanceLib.dll.embed.manifest.res" Debug\PCRInstanceLib_manifest.rc 
+       Link:
+         E:\2010\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\PCRInstanceLib.dll" /INCREMENTAL /NOLOGO Language.lib /DEF:".\PCRInstanceLib.def" /MANIFEST /ManifestFile:"Debug\PCRInstanceLib.dll.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\PCRInstanceLib.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\PCRInstanceLib.lib" /MACHINE:X86 /DLL Debug\PCRInstanceLib.res
+         Debug\PCRInstanceLib.dll.embed.manifest.res
+         Debug\dllmain.obj
+         Debug\HeatMCheckParam.obj
+         Debug\InstanceDemo.obj
+         Debug\InstancePCR.obj
+         Debug\InstancePS384.obj
+         Debug\InstancePS96.obj
+         Debug\InstrumentPCR.obj
+         Debug\LogDataDB.obj
+         Debug\LogFile.obj
+         Debug\LogManager.obj
+         Debug\PCRInstanceLib.obj
+         Debug\PeltierCheckParam.obj
+         Debug\PublicFun.obj
+         Debug\SensorMCheckParam.obj
+         Debug\SerialPortPCR.obj
+         Debug\stdafx.obj
+            正在创建库 D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\PCRInstanceLib.lib 和对象 D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\PCRInstanceLib.exp
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /out:"Debug\PCRInstanceLib.dll.embed.manifest" /manifest Debug\PCRInstanceLib.dll.intermediate.manifest E:\2010\VC\Include\Manifest\dpiaware.manifest
+         所有输出均为最新。
+       LinkEmbedManifest:
+         所有输出均为最新。
+         PCRInstanceLib.vcxproj -> D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\PCRInstanceLib.dll
+       FinalizeBuildStatus:
+         正在删除文件“Debug\PCRInstanceLib.unsuccessfulbuild”。
+         正在对“Debug\PCRInstanceLib.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“D:\PS96PCRV2.1.24 - 96孔位光扫描\PCRInstanceLib\PCRInstanceLib.vcxproj”(build 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:10.76

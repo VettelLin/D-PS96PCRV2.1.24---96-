@@ -1,0 +1,38 @@
+﻿生成启动时间为 2026/1/5 10:58:14。
+     1>项目“D:\PS96PCRV2.1.24 - 96孔位光扫描\Language\Language.vcxproj”在节点 2 上(build 个目标)。
+     1>InitializeBuildStatus:
+         正在创建“Debug\Language.unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+       ClCompile:
+         E:\2010\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _WINDOWS /D _DEBUG /D _USRDLL /D _AFXEXT /D _WINDLL /D _UNICODE /D UNICODE /D _AFXDLL /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"StdAfx.h" /Fp"Debug\Language.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         E:\2010\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _WINDOWS /D _DEBUG /D _USRDLL /D _AFXEXT /D _WINDLL /D _UNICODE /D UNICODE /D _AFXDLL /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\Language.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt Language.cpp LanguageInfo.cpp
+         LanguageInfo.cpp
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\language\languageinfo.cpp(120): warning C4244: “参数”: 从“double”转换到“const int”，可能丢失数据
+     1>d:\ps96pcrv2.1.24 - 96孔位光扫描\language\languageinfo.cpp(121): warning C4244: “参数”: 从“double”转换到“const int”，可能丢失数据
+         Language.cpp
+         正在生成代码...
+       ResourceCompile:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /D _DEBUG /D _UNICODE /D UNICODE /D _AFXDLL /l"0x0409" /IDebug\ /nologo /fo"Debug\Language.res" Language.rc 
+       ManifestResourceCompile:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /nologo /fo"Debug\Language.dll.embed.manifest.res" Debug\Language_manifest.rc 
+       Link:
+         E:\2010\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\Language.dll" /INCREMENTAL /NOLOGO libxl.lib /DEF:".\Language.def" /MANIFEST /ManifestFile:"Debug\Language.dll.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\Language.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\Language.lib" /MACHINE:X86 /DLL Debug\Language.res
+         Debug\Language.dll.embed.manifest.res
+         Debug\Language.obj
+         Debug\LanguageInfo.obj
+         Debug\stdafx.obj
+            正在创建库 D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\Language.lib 和对象 D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\Language.exp
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /out:"Debug\Language.dll.embed.manifest" /manifest Debug\Language.dll.intermediate.manifest E:\2010\VC\Include\Manifest\dpiaware.manifest
+         所有输出均为最新。
+       LinkEmbedManifest:
+         所有输出均为最新。
+         Language.vcxproj -> D:\PS96PCRV2.1.24 - 96孔位光扫描\Debug\Language.dll
+       FinalizeBuildStatus:
+         正在删除文件“Debug\Language.unsuccessfulbuild”。
+         正在对“Debug\Language.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“D:\PS96PCRV2.1.24 - 96孔位光扫描\Language\Language.vcxproj”(build 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:05.53
